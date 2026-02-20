@@ -1,0 +1,12 @@
+# Excluir del build de Docker
+__pycache__
+*.pyc
+.venv
+venv
+.git
+.gitignore
+*.csv
+knowledge_base/*.csv
+docs/
+scripts/
+README.md

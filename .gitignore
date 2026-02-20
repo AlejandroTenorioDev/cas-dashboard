@@ -1,0 +1,14 @@
+# Base de conocimiento (datos subidos por usuarios)
+knowledge_base/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.Python
+
+# Claves y secretos
+*.pem
+.env
