@@ -46,3 +46,4 @@ En la nube (sin CSV en el repo): usa **"Solo archivos subidos"** como fuente de 
 
 - El CSAT es **estimado** (no hay valoraciones explícitas): se usa análisis de palabras clave en español.
 - El SLA se calcula como tiempo desde el `CAS_REQUEST_CREATED` hasta el primer `MESSAGE` de un usuario diferente (agente).
+# cas-dashboard
